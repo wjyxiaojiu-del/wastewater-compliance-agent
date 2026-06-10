@@ -1,0 +1,61 @@
+{
+  "standard_id": "GB21900-2008",
+  "standard_name": "电镀污染物排放标准",
+  "standard_name_en": "Emission Standard of Pollutants for Electroplating",
+  "issuer": "环境保护部",
+  "issue_date": "2008-06-25",
+  "implement_date": "2008-08-01",
+  "scope": "适用于现有电镀企业、拥有电镀设施的企业（包括有电镀工序的企业）的水污染物排放管理，以及电镀企业建设项目的环境影响评价、环境保护设施设计、竣工环境保护验收及其投产后的水污染物排放管理。",
+  "grade_limits": {
+    "新建企业总排放口": {
+      "pH": {"min": 6, "max": 9, "unit": "-"},
+      "SS": {"value": 50, "unit": "mg/L"},
+      "COD": {"value": 80, "unit": "mg/L"},
+      "NH3-N": {"value": 15, "unit": "mg/L"},
+      "TN": {"value": 20, "unit": "mg/L"},
+      "TP": {"value": 1.0, "unit": "mg/L"},
+      "石油类": {"value": 3.0, "unit": "mg/L"},
+      "氟化物": {"value": 10, "unit": "mg/L"},
+      "总氰化物": {"value": 0.3, "unit": "mg/L"},
+      "总铜": {"value": 0.5, "unit": "mg/L"},
+      "总锌": {"value": 1.5, "unit": "mg/L"},
+      "总铁": {"value": 3.0, "unit": "mg/L"},
+      "总铝": {"value": 3.0, "unit": "mg/L"}
+    },
+    "新建企业车间排口": {
+      "总铬": {"value": 0.5, "unit": "mg/L"},
+      "六价铬": {"value": 0.1, "unit": "mg/L"},
+      "总镍": {"value": 0.1, "unit": "mg/L"},
+      "总镉": {"value": 0.01, "unit": "mg/L"},
+      "总银": {"value": 0.1, "unit": "mg/L"},
+      "总铅": {"value": 0.1, "unit": "mg/L"},
+      "总汞": {"value": 0.005, "unit": "mg/L"}
+    },
+    "特别排放限值总排口": {
+      "pH": {"min": 6, "max": 9, "unit": "-"},
+      "SS": {"value": 30, "unit": "mg/L"},
+      "COD": {"value": 50, "unit": "mg/L"},
+      "NH3-N": {"value": 8, "unit": "mg/L"},
+      "TN": {"value": 15, "unit": "mg/L"},
+      "TP": {"value": 0.5, "unit": "mg/L"},
+      "石油类": {"value": 2.0, "unit": "mg/L"},
+      "氟化物": {"value": 10, "unit": "mg/L"},
+      "总氰化物": {"value": 0.2, "unit": "mg/L"},
+      "总铜": {"value": 0.3, "unit": "mg/L"},
+      "总锌": {"value": 1.0, "unit": "mg/L"},
+      "总铁": {"value": 2.0, "unit": "mg/L"},
+      "总铝": {"value": 2.0, "unit": "mg/L"}
+    },
+    "特别排放限值车间排口": {
+      "总铬": {"value": 0.5, "unit": "mg/L"},
+      "六价铬": {"value": 0.1, "unit": "mg/L"},
+      "总镍": {"value": 0.1, "unit": "mg/L"},
+      "总镉": {"value": 0.01, "unit": "mg/L"},
+      "总银": {"value": 0.1, "unit": "mg/L"},
+      "总铅": {"value": 0.1, "unit": "mg/L"},
+      "总汞": {"value": 0.005, "unit": "mg/L"}
+    }
+  },
+  "applicable_industries": ["电镀企业", "拥有电镀设施的企业", "有电镀工序的企业"],
+  "notes": "新建企业自2008年8月1日起执行表2标准。第一类污染物（总铬、六价铬、总镍、总镉、总银、总铅、总汞）在车间或生产设施废水排放口监测；第二类污染物在企业废水总排放口监测。特别排放限值适用于环境敏感地区。"
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "SAMPLE-001",
+    "enterprise_name": "江苏瑞丰化工有限公司",
+    "industry": "化工",
+    "province": "江苏",
+    "city": "南京",
+    "discharge_port": "DW001",
+    "discharge_type": "排入城镇下水道",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "三级标准",
+    "detection_date": "2025-05-20",
+    "description": "化工企业综合废水，部分指标超标",
+    "pollutants": [
+      {"name": "COD", "value": 520, "unit": "mg/L"},
+      {"name": "BOD5", "value": 180, "unit": "mg/L"},
+      {"name": "SS", "value": 350, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 45, "unit": "mg/L"},
+      {"name": "TP", "value": 2.8, "unit": "mg/L"},
+      {"name": "pH", "value": 6.5, "unit": "-"},
+      {"name": "石油类", "value": 15, "unit": "mg/L"}
+    ]
+  },
+  {
+    "id": "SAMPLE-002",
+    "enterprise_name": "浙江绿源纺织印染有限公司",
+    "industry": "纺织",
+    "province": "浙江",
+    "city": "绍兴",
+    "discharge_port": "DW002",
+    "discharge_type": "排入地表水IV类水域",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "二级标准",
+    "detection_date": "2025-05-21",
+    "description": "纺织印染企业，色度和COD偏高",
+    "pollutants": [
+      {"name": "COD", "value": 180, "unit": "mg/L"},
+      {"name": "BOD5", "value": 35, "unit": "mg/L"},
+      {"name": "SS", "value": 120, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 20, "unit": "mg/L"},
+      {"name": "TP", "value": 0.8, "unit": "mg/L"},
+      {"name": "pH", "value": 8.5, "unit": "-"},
+      {"name": "色度", "value": 100, "unit": "倍"}
+    ]
+  },
+  {
+    "id": "SAMPLE-003",
+    "enterprise_name": "山东华泰造纸有限公司",
+    "industry": "造纸",
+    "province": "山东",
+    "city": "潍坊",
+    "discharge_port": "DW003",
+    "discharge_type": "排入城镇下水道",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "三级标准",
+    "detection_date": "2025-05-22",
+    "description": "造纸企业，COD和SS严重超标",
+    "pollutants": [
+      {"name": "COD", "value": 680, "unit": "mg/L"},
+      {"name": "BOD5", "value": 350, "unit": "mg/L"},
+      {"name": "SS", "value": 450, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 30, "unit": "mg/L"},
+      {"name": "pH", "value": 7.2, "unit": "-"},
+      {"name": "色度", "value": 150, "unit": "倍"}
+    ]
+  },
+  {
+    "id": "SAMPLE-004",
+    "enterprise_name": "广东碧水食品加工有限公司",
+    "industry": "食品",
+    "province": "广东",
+    "city": "佛山",
+    "discharge_port": "DW001",
+    "discharge_type": "排入地表水III类水域",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "一级标准",
+    "detection_date": "2025-05-23",
+    "description": "食品企业，水质较好，基本达标",
+    "pollutants": [
+      {"name": "COD", "value": 85, "unit": "mg/L"},
+      {"name": "BOD5", "value": 18, "unit": "mg/L"},
+      {"name": "SS", "value": 55, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 12, "unit": "mg/L"},
+      {"name": "TP", "value": 0.4, "unit": "mg/L"},
+      {"name": "pH", "value": 7.0, "unit": "-"}
+    ]
+  },
+  {
+    "id": "SAMPLE-005",
+    "enterprise_name": "河北恒达电镀有限公司",
+    "industry": "电镀",
+    "province": "河北",
+    "city": "廊坊",
+    "discharge_port": "DW001",
+    "discharge_type": "排入城镇下水道",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "三级标准",
+    "detection_date": "2025-05-24",
+    "description": "电镀企业，重金属多项超标",
+    "pollutants": [
+      {"name": "COD", "value": 120, "unit": "mg/L"},
+      {"name": "总铬", "value": 2.0, "unit": "mg/L"},
+      {"name": "六价铬", "value": 0.8, "unit": "mg/L"},
+      {"name": "总镍", "value": 1.5, "unit": "mg/L"},
+      {"name": "总镉", "value": 0.15, "unit": "mg/L"},
+      {"name": "pH", "value": 4.5, "unit": "-"},
+      {"name": "SS", "value": 200, "unit": "mg/L"}
+    ]
+  },
+  {
+    "id": "SAMPLE-006",
+    "enterprise_name": "上海张江制药科技有限公司",
+    "industry": "制药",
+    "province": "上海",
+    "city": "上海",
+    "discharge_port": "DW001",
+    "discharge_type": "排入城镇下水道",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "三级标准",
+    "detection_date": "2025-05-25",
+    "description": "制药企业，全部达标",
+    "pollutants": [
+      {"name": "COD", "value": 280, "unit": "mg/L"},
+      {"name": "BOD5", "value": 120, "unit": "mg/L"},
+      {"name": "SS", "value": 180, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 25, "unit": "mg/L"},
+      {"name": "TP", "value": 1.5, "unit": "mg/L"},
+      {"name": "pH", "value": 7.5, "unit": "-"}
+    ]
+  },
+  {
+    "id": "SAMPLE-007",
+    "enterprise_name": "辽宁北方冶金有限公司",
+    "industry": "冶金",
+    "province": "辽宁",
+    "city": "沈阳",
+    "discharge_port": "DW002",
+    "discharge_type": "排入地表水IV类水域",
+    "matched_standard": "GB8978-1996",
+    "matched_grade": "二级标准",
+    "detection_date": "2025-05-25",
+    "description": "冶金企业，重金属和COD超标",
+    "pollutants": [
+      {"name": "COD", "value": 200, "unit": "mg/L"},
+      {"name": "SS", "value": 180, "unit": "mg/L"},
+      {"name": "总铅", "value": 1.5, "unit": "mg/L"},
+      {"name": "总砷", "value": 0.8, "unit": "mg/L"},
+      {"name": "总锌", "value": 6.0, "unit": "mg/L"},
+      {"name": "pH", "value": 5.5, "unit": "-"},
+      {"name": "石油类", "value": 12, "unit": "mg/L"}
+    ]
+  },
+  {
+    "id": "SAMPLE-008",
+    "enterprise_name": "湖北长江城镇污水处理厂",
+    "industry": "城镇污水处理厂",
+    "province": "湖北",
+    "city": "武汉",
+    "discharge_port": "DW001",
+    "discharge_type": "排入地表水III类水域",
+    "matched_standard": "GB18918-2002",
+    "matched_grade": "一级B标准",
+    "detection_date": "2025-05-25",
+    "description": "城镇污水处理厂，NH3-N临界超标",
+    "pollutants": [
+      {"name": "COD", "value": 45, "unit": "mg/L"},
+      {"name": "BOD5", "value": 15, "unit": "mg/L"},
+      {"name": "SS", "value": 18, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 9.5, "unit": "mg/L"},
+      {"name": "TP", "value": 0.8, "unit": "mg/L"},
+      {"name": "TN", "value": 18, "unit": "mg/L"},
+      {"name": "pH", "value": 7.2, "unit": "-"}
+    ]
+  },
+  {
+    "id": "SAMPLE-009",
+    "enterprise_name": "安徽马鞍山钢铁联合有限公司",
+    "industry": "钢铁",
+    "province": "安徽",
+    "city": "马鞍山",
+    "discharge_port": "DW001",
+    "discharge_type": "排入地表水III类水域",
+    "matched_standard": "GB13456-2012",
+    "matched_grade": "钢铁联合企业直接排放",
+    "detection_date": "2025-05-26",
+    "description": "钢铁联合企业，石油类和 SS 偏高",
+    "pollutants": [
+      {"name": "COD", "value": 80, "unit": "mg/L"},
+      {"name": "SS", "value": 60, "unit": "mg/L"},
+      {"name": "石油类", "value": 8.0, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 10, "unit": "mg/L"},
+      {"name": "TP", "value": 0.5, "unit": "mg/L"},
+      {"name": "pH", "value": 7.8, "unit": "-"},
+      {"name": "总锌", "value": 2.0, "unit": "mg/L"}
+    ]
+  },
+  {
+    "id": "SAMPLE-010",
+    "enterprise_name": "内蒙古蒙西啤酒有限公司",
+    "industry": "啤酒",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "discharge_port": "DW001",
+    "discharge_type": "排入城镇污水处理厂",
+    "matched_standard": "GB19821-2005",
+    "matched_grade": "预处理排放限值",
+    "detection_date": "2025-05-26",
+    "description": "啤酒企业排入污水处理厂，COD 较高",
+    "pollutants": [
+      {"name": "COD", "value": 500, "unit": "mg/L"},
+      {"name": "BOD5", "value": 300, "unit": "mg/L"},
+      {"name": "SS", "value": 250, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 35, "unit": "mg/L"},
+      {"name": "TP", "value": 5.0, "unit": "mg/L"},
+      {"name": "pH", "value": 6.8, "unit": "-"}
+    ]
+  },
+  {
+    "id": "SAMPLE-011",
+    "enterprise_name": "四川沱牌舍得酒业有限公司",
+    "industry": "白酒",
+    "province": "四川",
+    "city": "遂宁",
+    "discharge_port": "DW001",
+    "discharge_type": "排入地表水IV、V类水域",
+    "matched_standard": "GB27631-2011",
+    "matched_grade": "直接排放",
+    "detection_date": "2025-05-27",
+    "description": "白酒酿造企业，BOD5 和 COD 偏高但基本达标",
+    "pollutants": [
+      {"name": "COD", "value": 90, "unit": "mg/L"},
+      {"name": "BOD5", "value": 28, "unit": "mg/L"},
+      {"name": "SS", "value": 50, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 8, "unit": "mg/L"},
+      {"name": "TP", "value": 0.6, "unit": "mg/L"},
+      {"name": "pH", "value": 7.0, "unit": "-"}
+    ]
+  },
+  {
+    "id": "SAMPLE-012",
+    "enterprise_name": "福建泉州纺织染整工业园",
+    "industry": "纺织",
+    "province": "福建",
+    "city": "泉州",
+    "discharge_port": "DW001",
+    "discharge_type": "排入地表水III类水域",
+    "matched_standard": "GB4287-2012",
+    "matched_grade": "直接排放",
+    "detection_date": "2025-05-27",
+    "description": "纺织染整企业，色度和 COD 严重超标",
+    "pollutants": [
+      {"name": "COD", "value": 220, "unit": "mg/L"},
+      {"name": "BOD5", "value": 50, "unit": "mg/L"},
+      {"name": "SS", "value": 100, "unit": "mg/L"},
+      {"name": "NH3-N", "value": 18, "unit": "mg/L"},
+      {"name": "TP", "value": 1.2, "unit": "mg/L"},
+      {"name": "色度", "value": 200, "unit": "倍"},
+      {"name": "pH", "value": 9.2, "unit": "-"}
+    ]
+  }
+]

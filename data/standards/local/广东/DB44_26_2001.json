@@ -1,0 +1,25 @@
+{
+  "standard_id": "DB44/26-2001",
+  "standard_name": "水污染物排放限值",
+  "standard_name_en": "Discharge Limits of Water Pollutants",
+  "province": "广东",
+  "priority_over_national": true,
+  "national_standard_ref": "GB18918-2002",
+  "issuer": "广东省人民政府",
+  "issue_date": "2001-08-20",
+  "implement_date": "2002-01-01",
+  "scope": "适用于广东省辖区内向水体排放污染物的一切单位和个人的排放管理。",
+  "grade_limits": {
+    "一级标准": {
+      "COD": {"value": 50, "unit": "mg/L"},
+      "BOD5": {"value": 10, "unit": "mg/L"},
+      "SS": {"value": 10, "unit": "mg/L"},
+      "NH3-N": {"value": 5, "unit": "mg/L"},
+      "TP": {"value": 0.5, "unit": "mg/L"},
+      "TN": {"value": 15, "unit": "mg/L"},
+      "pH": {"min": 6, "max": 9, "unit": "-"}
+    }
+  },
+  "applicable_industries": ["城镇污水处理厂", "工业园区污水处理厂"],
+  "notes": "广东省地方标准，一级限值与国家标准 GB18918-2002 一级A标准基本一致。"
+}

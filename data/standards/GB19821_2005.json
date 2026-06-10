@@ -1,0 +1,27 @@
+{
+  "standard_id": "GB19821-2005",
+  "standard_name": "啤酒工业污染物排放标准",
+  "standard_name_en": "Discharge Standard of Pollutants for Beer Industry",
+  "issuer": "生态环境部",
+  "issue_date": "2005-07-21",
+  "implement_date": "2005-10-01",
+  "scope": "适用于啤酒工业企业（包括麦芽制造、啤酒酿造等）的水污染物排放管理，以及啤酒工业建设项目的环境影响评价、环境保护设施设计、竣工环境保护验收及其投产后的水污染物排放管理。",
+  "grade_limits": {
+    "预处理标准（排入城镇下水道）": {
+      "pH": "6~9",
+      "COD": 500,
+      "BOD5": 300,
+      "SS": 400
+    },
+    "排放标准（排入自然水体）": {
+      "pH": "6~9",
+      "COD": 80,
+      "BOD5": 20,
+      "SS": 70,
+      "氨氮": 15,
+      "总磷": 3
+    }
+  },
+  "applicable_industries": ["食品", "啤酒"],
+  "notes": "预处理标准适用于排入设有城镇污水处理厂的城镇下水道的啤酒工业企业。"
+}

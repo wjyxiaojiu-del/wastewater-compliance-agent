@@ -1,0 +1,38 @@
+{
+  "standard_id": "GB 13457-1992",
+  "standard_name": "肉类加工工业水污染物排放标准",
+  "standard_name_en": "Discharge standard of water pollutants for meat processing industry",
+  "issuer": "生态环境部",
+  "issue_date": "1992-05-18",
+  "implement_date": "1992-07-01",
+  "scope": "适用于畜类屠宰加工、禽类屠宰加工和肉制品加工企业的水污染物排放管理。",
+  "grade_limits": {
+    "一级标准": {
+      "pH": "6.0~8.5",
+      "SS": 60,
+      "BOD5": 30,
+      "COD": 80,
+      "动植物油": 15,
+      "大肠菌群数": 5000
+    },
+    "二级标准": {
+      "pH": "6.0~8.5",
+      "SS": 120,
+      "BOD5": 60,
+      "COD": 120,
+      "动植物油": 20
+    },
+    "三级标准": {
+      "pH": "6.0~8.5",
+      "SS": 400,
+      "BOD5": 300,
+      "COD": 500,
+      "动植物油": 60
+    }
+  },
+  "applicable_industries": [
+    "食品",
+    "肉类加工"
+  ],
+  "notes": "禽类屠宰加工和肉制品加工限值略有差异，大肠菌群数单位为个/L。"
+}

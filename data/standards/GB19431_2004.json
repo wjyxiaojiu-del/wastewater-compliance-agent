@@ -1,0 +1,30 @@
+{
+  "standard_id": "GB 19431-2004",
+  "standard_name": "味精工业污染物排放标准",
+  "standard_name_en": "Discharge standard of pollutants for monosodium glutamate industry",
+  "issuer": "生态环境部",
+  "issue_date": "2004-01-18",
+  "implement_date": "2004-04-01",
+  "scope": "适用于味精工业企业水污染物排放的管理。",
+  "grade_limits": {
+    "表1（2003年12月31日前建设）": {
+      "pH": "6~9",
+      "COD": 300,
+      "BOD5": 100,
+      "SS": 150,
+      "氨氮": 70
+    },
+    "表2（2004年1月1日起建设）": {
+      "pH": "6~9",
+      "COD": 200,
+      "BOD5": 80,
+      "SS": 100,
+      "氨氮": 50
+    }
+  },
+  "applicable_industries": [
+    "食品",
+    "味精"
+  ],
+  "notes": "排入设有二级污水处理厂的城镇排水系统时，执行环保部门核定的排放要求。"
+}

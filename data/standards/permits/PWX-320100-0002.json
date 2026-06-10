@@ -1,0 +1,42 @@
+{
+  "permit_id": "PWX-320100-0002",
+  "enterprise_name": "南京某化工有限公司",
+  "enterprise_id": "913200009876543210",
+  "province": "江苏",
+  "city": "南京",
+  "industry": "化工",
+  "issue_authority": "南京市生态环境局",
+  "issue_date": "2024-01-15",
+  "expire_date": "2029-01-14",
+  "discharge_ports": [
+    {
+      "port_id": "DW001",
+      "port_name": "生产废水排放口",
+      "discharge_type": "排入污水处理厂",
+      "limits": {
+        "COD": {"value": 300, "unit": "mg/L"},
+        "BOD5": {"value": 100, "unit": "mg/L"},
+        "SS": {"value": 150, "unit": "mg/L"},
+        "NH3-N": {"value": 25, "unit": "mg/L"},
+        "TP": {"value": 2.0, "unit": "mg/L"},
+        "TN": {"value": 30, "unit": "mg/L"},
+        "pH": {"min": 6, "max": 9, "unit": "-"},
+        "挥发酚": {"value": 0.5, "unit": "mg/L"}
+      }
+    },
+    {
+      "port_id": "DW002",
+      "port_name": "生活污水排放口",
+      "discharge_type": "排入污水处理厂",
+      "limits": {
+        "COD": {"value": 250, "unit": "mg/L"},
+        "BOD5": {"value": 80, "unit": "mg/L"},
+        "SS": {"value": 120, "unit": "mg/L"},
+        "NH3-N": {"value": 20, "unit": "mg/L"},
+        "pH": {"min": 6, "max": 9, "unit": "-"}
+      }
+    }
+  ],
+  "special_conditions": "含特征污染物挥发酚，需单独监测",
+  "notes": "生产废水需预处理后接入园区污水处理厂"
+}

@@ -1,0 +1,25 @@
+{
+  "standard_id": "DB33/2169-2018",
+  "standard_name": "城镇污水处理厂主要水污染物排放标准",
+  "standard_name_en": "Discharge Standard of Major Water Pollutants for Municipal Wastewater Treatment Plant",
+  "province": "浙江",
+  "priority_over_national": true,
+  "national_standard_ref": "GB18918-2002",
+  "issuer": "浙江省人民政府",
+  "issue_date": "2018-12-29",
+  "implement_date": "2019-01-01",
+  "scope": "适用于浙江省城镇污水处理厂主要水污染物的排放管理。",
+  "grade_limits": {
+    "一级标准": {
+      "COD": {"value": 40, "unit": "mg/L"},
+      "BOD5": {"value": 8, "unit": "mg/L"},
+      "SS": {"value": 8, "unit": "mg/L"},
+      "NH3-N": {"value": 3, "unit": "mg/L"},
+      "TP": {"value": 0.3, "unit": "mg/L"},
+      "TN": {"value": 12, "unit": "mg/L"},
+      "pH": {"min": 6, "max": 9, "unit": "-"}
+    }
+  },
+  "applicable_industries": ["城镇污水处理厂"],
+  "notes": "浙江省地方标准，主要水污染物限值严于国家标准 GB18918-2002 一级A标准约10-20%。"
+}

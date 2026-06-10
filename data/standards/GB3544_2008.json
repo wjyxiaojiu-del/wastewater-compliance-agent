@@ -1,0 +1,58 @@
+{
+  "standard_id": "GB3544-2008",
+  "standard_name": "制浆造纸工业水污染物排放标准",
+  "standard_name_en": "Discharge Standard of Water Pollutants for Pulp and Paper Industry",
+  "issuer": "环境保护部",
+  "issue_date": "2008-06-25",
+  "implement_date": "2008-08-01",
+  "scope": "适用于现有制浆、造纸、制浆与造纸联合企业（包括废纸制浆企业）的水污染物排放管理，以及制浆、造纸、制浆与造纸联合企业建设项目的环境影响评价、环境保护设施设计、竣工环境保护验收及其投产后的水污染物排放管理。",
+  "grade_limits": {
+    "制浆企业直接排放": {
+      "COD": {"value": 100, "unit": "mg/L"},
+      "BOD5": {"value": 50, "unit": "mg/L"},
+      "SS": {"value": 70, "unit": "mg/L"},
+      "NH3-N": {"value": 15, "unit": "mg/L"},
+      "TN": {"value": 18, "unit": "mg/L"},
+      "TP": {"value": 1.0, "unit": "mg/L"},
+      "色度": {"value": 80, "unit": "倍"},
+      "pH": {"min": 6, "max": 9, "unit": "-"},
+      "AOX": {"value": 15, "unit": "mg/L"},
+      "二噁英": {"value": 30, "unit": "pg/L"}
+    },
+    "造纸企业直接排放": {
+      "COD": {"value": 80, "unit": "mg/L"},
+      "BOD5": {"value": 20, "unit": "mg/L"},
+      "SS": {"value": 30, "unit": "mg/L"},
+      "NH3-N": {"value": 8, "unit": "mg/L"},
+      "TN": {"value": 12, "unit": "mg/L"},
+      "TP": {"value": 0.8, "unit": "mg/L"},
+      "色度": {"value": 50, "unit": "倍"},
+      "pH": {"min": 6, "max": 9, "unit": "-"},
+      "AOX": {"value": 12, "unit": "mg/L"}
+    },
+    "联合生产企业直接排放": {
+      "COD": {"value": 90, "unit": "mg/L"},
+      "COD_废纸制浆": {"value": 120, "unit": "mg/L"},
+      "BOD5": {"value": 30, "unit": "mg/L"},
+      "SS": {"value": 50, "unit": "mg/L"},
+      "NH3-N": {"value": 10, "unit": "mg/L"},
+      "TN": {"value": 15, "unit": "mg/L"},
+      "TP": {"value": 1.0, "unit": "mg/L"},
+      "色度": {"value": 50, "unit": "倍"},
+      "pH": {"min": 6, "max": 9, "unit": "-"},
+      "AOX": {"value": 15, "unit": "mg/L"}
+    },
+    "特别排放限值": {
+      "COD": {"value": 50, "unit": "mg/L"},
+      "BOD5": {"value": 10, "unit": "mg/L"},
+      "SS": {"value": 10, "unit": "mg/L"},
+      "NH3-N": {"value": 5, "unit": "mg/L"},
+      "TN": {"value": 10, "unit": "mg/L"},
+      "TP": {"value": 0.5, "unit": "mg/L"},
+      "色度": {"value": 30, "unit": "倍"},
+      "pH": {"min": 6, "max": 9, "unit": "-"}
+    }
+  },
+  "applicable_industries": ["制浆企业", "造纸企业", "制浆和造纸联合生产企业", "废纸制浆企业"],
+  "notes": "新建企业自2008年8月1日起执行本标准。联合生产企业以废纸为原料制浆时COD执行120 mg/L限值，其他原料执行90 mg/L限值。二噁英指标仅适用于采用含氯漂白工艺的制浆企业。特别排放限值适用于环境敏感地区。"
+}

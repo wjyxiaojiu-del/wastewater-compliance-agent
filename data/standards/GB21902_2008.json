@@ -1,0 +1,33 @@
+{
+  "standard_id": "GB21902-2008",
+  "standard_name": "合成革与人造革工业污染物排放标准",
+  "standard_name_en": "Emission Standard of Pollutants for Synthetic Leather and Artificial Leather Industry",
+  "issuer": "生态环境部",
+  "issue_date": "2008-06-25",
+  "implement_date": "2008-08-01",
+  "scope": "适用于合成革与人造革工业企业（包括采用干法、湿法、超纤等工艺生产合成革、人造革的企业）的水污染物排放管理，以及合成革与人造革工业企业建设项目的环境影响评价、环境保护设施设计、竣工环境保护验收及其投产后的水污染物排放管理。",
+  "grade_limits": {
+    "直接排放": {
+      "pH": "6~9",
+      "色度": 50,
+      "SS": 40,
+      "COD": 80,
+      "氨氮": 8,
+      "总氮": 15,
+      "总磷": 1.0,
+      "DMF": 2,
+      "甲苯": 0.1
+    },
+    "特别排放限值": {
+      "pH": "6~9",
+      "SS": 20,
+      "COD": 60,
+      "氨氮": 3,
+      "总氮": 15,
+      "总磷": 0.5,
+      "DMF": 1
+    }
+  },
+  "applicable_industries": ["合成革", "人造革"],
+  "notes": "DMF（二甲基甲酰胺）为特征污染物。"
+}

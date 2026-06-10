@@ -1,0 +1,36 @@
+{
+  "standard_id": "GB21903-2008",
+  "standard_name": "发酵类制药工业水污染物排放标准",
+  "standard_name_en": "Discharge Standard of Water Pollutants for Fermentation Pharmaceutical Industry",
+  "issuer": "环境保护部",
+  "issue_date": "2008-06-25",
+  "implement_date": "2008-08-01",
+  "scope": "适用于发酵类制药工业企业的水污染物排放管理。",
+  "grade_limits": {
+    "直接排放": {
+      "pH": "6~9",
+      "色度": 60,
+      "SS": 60,
+      "BOD5": "40(30)",
+      "COD": "120(100)",
+      "氨氮": "35(25)",
+      "总氮": "70(50)",
+      "总磷": 1.0,
+      "总有机碳": "40(30)",
+      "急性毒性": 0.07,
+      "总锌": 3.0,
+      "总氰化物": 0.5
+    },
+    "间接排放": {
+      "pH": "6~9",
+      "COD": 500,
+      "BOD5": 300,
+      "SS": 400,
+      "氨氮": 45,
+      "总氮": 70,
+      "总磷": 8.0
+    }
+  },
+  "applicable_industries": ["制药"],
+  "notes": "括号内限值适用于同时生产发酵类原料药和混装制剂的生产企业。急性毒性单位为mg/L（HgCl2毒性当量）。"
+}

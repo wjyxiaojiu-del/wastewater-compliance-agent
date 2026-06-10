@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/chroma_db/
+data/uploads/
+data/diagnosis_history.json
+.venv/
+*.egg-info/

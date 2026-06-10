@@ -1,0 +1,30 @@
+{
+  "permit_id": "PWX-330100-0001",
+  "enterprise_name": "杭州某印染有限公司",
+  "enterprise_id": "913300001234567890",
+  "province": "浙江",
+  "city": "杭州",
+  "industry": "纺织",
+  "issue_authority": "杭州市生态环境局",
+  "issue_date": "2023-06-01",
+  "expire_date": "2028-05-31",
+  "discharge_ports": [
+    {
+      "port_id": "DW001",
+      "port_name": "总排放口",
+      "discharge_type": "排入地表水IV类水域",
+      "limits": {
+        "COD": {"value": 60, "unit": "mg/L"},
+        "BOD5": {"value": 15, "unit": "mg/L"},
+        "SS": {"value": 20, "unit": "mg/L"},
+        "NH3-N": {"value": 5, "unit": "mg/L"},
+        "TP": {"value": 0.5, "unit": "mg/L"},
+        "TN": {"value": 15, "unit": "mg/L"},
+        "pH": {"min": 6, "max": 9, "unit": "-"},
+        "色度": {"value": 40, "unit": "倍"}
+      }
+    }
+  ],
+  "special_conditions": "废水经处理后排入钱塘江IV类水域",
+  "notes": "本许可证限值基于环评批复和排污权交易确定"
+}

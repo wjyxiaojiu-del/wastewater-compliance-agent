@@ -1,0 +1,31 @@
+{
+  "permit_id": "PWX-440100-0003",
+  "enterprise_name": "广州某造纸有限公司",
+  "enterprise_id": "914400005555666677",
+  "province": "广东",
+  "city": "广州",
+  "industry": "造纸",
+  "issue_authority": "广州市生态环境局",
+  "issue_date": "2022-11-01",
+  "expire_date": "2027-10-31",
+  "discharge_ports": [
+    {
+      "port_id": "DW001",
+      "port_name": "制浆废水排放口",
+      "discharge_type": "排入地表水III类水域",
+      "limits": {
+        "COD": {"value": 80, "unit": "mg/L"},
+        "BOD5": {"value": 20, "unit": "mg/L"},
+        "SS": {"value": 30, "unit": "mg/L"},
+        "NH3-N": {"value": 8, "unit": "mg/L"},
+        "TP": {"value": 0.5, "unit": "mg/L"},
+        "TN": {"value": 12, "unit": "mg/L"},
+        "pH": {"min": 6, "max": 9, "unit": "-"},
+        "AOX": {"value": 12, "unit": "mg/L"},
+        "色度": {"value": 50, "unit": "倍"}
+      }
+    }
+  ],
+  "special_conditions": "制浆工段采用无元素氯漂白工艺",
+  "notes": "排放限值参照GB3544-2008制浆造纸工业水污染物排放标准"
+}

@@ -1,0 +1,25 @@
+{
+  "standard_id": "DB32/1072-2018",
+  "standard_name": "太湖地区城镇污水处理厂主要水污染物排放标准",
+  "standard_name_en": "Discharge Standard of Major Water Pollutants for Municipal Wastewater Treatment Plant in Taihu Lake Area",
+  "province": "江苏",
+  "priority_over_national": true,
+  "national_standard_ref": "GB18918-2002",
+  "issuer": "江苏省人民政府",
+  "issue_date": "2018-06-05",
+  "implement_date": "2018-09-01",
+  "scope": "适用于太湖地区城镇污水处理厂主要水污染物的排放管理。太湖地区包括南京市、苏州市、无锡市、常州市、镇江市及其所辖县（市）。",
+  "grade_limits": {
+    "一级标准": {
+      "COD": {"value": 30, "unit": "mg/L"},
+      "BOD5": {"value": 6, "unit": "mg/L"},
+      "SS": {"value": 5, "unit": "mg/L"},
+      "NH3-N": {"value": 1.5, "unit": "mg/L"},
+      "TP": {"value": 0.2, "unit": "mg/L"},
+      "TN": {"value": 10, "unit": "mg/L"},
+      "pH": {"min": 6, "max": 9, "unit": "-"}
+    }
+  },
+  "applicable_industries": ["城镇污水处理厂"],
+  "notes": "太湖流域特别排放限值，主要水污染物限值显著严于国家标准 GB18918-2002 一级A标准，是全国最严格的地方排放标准之一。"
+}
